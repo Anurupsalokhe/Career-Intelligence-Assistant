@@ -1,0 +1,20 @@
+[project]
+name = "career-intel-assistant"
+version = "0.1.0"
+description = "Career Intelligence Assistant - resume vs job postings with RAG"
+requires-python = ">=3.11"
+readme = "README.md"
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+select = ["E","F","I","UP","B","SIM","N","PL","RUF"]
+ignore = ["PLR0913","PLR2004"]
+
+[tool.black]
+line-length = 100
+target-version = ["py311"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
