@@ -1,4 +1,4 @@
-# Career Intelligence Assistant (Option 4)
+# Career Intelligence Assistant
 
 A small, well-engineered **Career Intelligence Assistant** that:
 - Ingests **one resume** + **multiple job descriptions**
