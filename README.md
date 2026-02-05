@@ -9,8 +9,6 @@ A small, well-engineered **Career Intelligence Assistant** that:
   - “Write interview prep questions based on gaps”
 - Provides a minimal UI (Streamlit) + an API (FastAPI)
 
-> This repo is built for the **Option 4** assignment requirements. fileciteturn0file0
-
 ---
 
 ## Quick start
